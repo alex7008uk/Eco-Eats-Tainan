@@ -37,6 +37,7 @@
 - TypeScript
 - Vite (構建工具)
 - Pinia (狀態管理)
+- Vue Router(路由管理)
 
 **UI & 視覺化**
 
