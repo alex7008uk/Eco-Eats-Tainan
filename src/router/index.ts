@@ -4,7 +4,12 @@ import type { RouteRecordRaw } from "vue-router";
 const routes: RouteRecordRaw[] = [
   {
     path: "/",
-    name: "Home",
+    name: "home",
+    component: () => import("@/pages/HomePage.vue"),
+  },
+  {
+    path: "/map",
+    name: "map",
     component: () => import("@/pages/MapDisplay.vue"),
   },
   {
@@ -12,7 +17,7 @@ const routes: RouteRecordRaw[] = [
     children: [
       {
         path: "",
-        name: "restaurantList",
+        name: "restaurant",
         component: () =>
           import("@/pages/RestaurantManagement/RestaurantList.vue"),
       },
